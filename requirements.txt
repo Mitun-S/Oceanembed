@@ -13,7 +13,10 @@ h5netcdf
 h5py
 fastapi
 uvicorn
+
+# Tests and lint
 pytest
 pytest-xdist
 httpx
+scikit-learn       # one test compares our solver with its isotonic regression
 ruff
