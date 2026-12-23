@@ -1,0 +1,33 @@
+# Raw and processed data. The monthly dataset ships with the repository.
+/data/*
+!/data/monthly_glorys.npz
+*.nc
+*.zarr/
+
+# Daily-model checkpoints and scratch results
+/artifacts/tscast_*.pt
+/artifacts/*.log
+
+# Secrets
+.env
+.env.*
+*.key
+credentials*
+.copernicusmarine/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Local files
+/*.log
+.claude/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

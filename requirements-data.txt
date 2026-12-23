@@ -1,0 +1,5 @@
+# Extra packages for downloading the source data again.
+copernicusmarine
+argopy
+erddapy<3          # argopy imports a private name that erddapy 3 removed
+certifi

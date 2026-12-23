@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.bat text eol=crlf
+*.gz binary
+*.npz binary
+*.npy binary
+*.pt binary
+*.parquet binary
+*.png binary

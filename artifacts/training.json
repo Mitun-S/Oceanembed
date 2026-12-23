@@ -1,0 +1,51 @@
+{
+  "dataset": "data/monthly_glorys.npz (GLORYS12V1, mid-month days)",
+  "selection": {
+    "fit_years": [
+      2019,
+      2020
+    ],
+    "validation_years": [
+      2021
+    ],
+    "climatology_rmse": 1.2402,
+    "mlp_rmse_by_seed": {
+      "42": 0.66,
+      "43": 0.659,
+      "44": 0.6619
+    },
+    "mlp_best_epoch_by_seed": {
+      "42": 14,
+      "43": 13,
+      "44": 6
+    },
+    "lightgbm_rmse": 0.6765
+  },
+  "served": "mlp",
+  "refit": {
+    "years": [
+      2019,
+      2020,
+      2021
+    ],
+    "epochs": 13,
+    "trees": [
+      493,
+      357,
+      203,
+      160,
+      110,
+      255,
+      266,
+      257,
+      357,
+      322,
+      386,
+      129,
+      130,
+      90,
+      62
+    ]
+  },
+  "sigma": "RMS residual of the 2019-2020 model on 2021, 5 x 5 cell neighbourhood"
+}

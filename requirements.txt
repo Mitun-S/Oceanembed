@@ -1,0 +1,19 @@
+# Everything the app, training, scoring and the tests need.
+numpy
+pandas
+pyarrow
+scipy
+torch
+lightgbm
+streamlit>=1.69
+altair
+xarray
+netCDF4
+h5netcdf
+h5py
+fastapi
+uvicorn
+pytest
+pytest-xdist
+httpx
+ruff

@@ -1,0 +1,25 @@
+{
+  "summary": "TS-Cast is a 3-D CNN that reads 11 days of satellite maps around each point (surface temperature, salinity, height, currents, wind). These scores were recorded in the original project, against 963 Argo profiles from 1 April to 23 June 2026. **They cannot be reproduced from this repository**, because the trained weights and the daily satellite data were never published with it.",
+  "runs": [
+    {
+      "Training epoch chosen on": "a validation block (fair)",
+      "Seeds": 3,
+      "RMSE (°C)": 0.976,
+      "Per seed": "0.997, 0.976, 0.957"
+    },
+    {
+      "Training epoch chosen on": "the test period (optimistic)",
+      "Seeds": 3,
+      "RMSE (°C)": 0.904,
+      "Per seed": "0.906, 0.902, 0.904"
+    }
+  ],
+  "notes": [
+    "The original project reported 0.906 °C. That run chose its best epoch on the same period it was scored on, so read 0.976 °C as the result. The fair runs also trained on fewer days, which accounts for part of the gap.",
+    "Climatology on the same profiles scores 1.189 °C. Where a true per-cell climatology exists (896 profiles) it scores 1.036 °C.",
+    "The 0.906 °C run is 0.14 °C too warm on average, with a mean per-depth correlation of 0.88.",
+    "Removing salinity made the model worse in all 3 seeds (0.907 to 0.932 °C). Removing currents or wind had no consistent effect.",
+    "Error bars after calibration held 91% of Argo values within 2σ (80% to 96% by depth; 95% is ideal).",
+    "These scores and the monthly model's scores use different years, inputs and profiles, so they should not be ranked against each other."
+  ]
+}
